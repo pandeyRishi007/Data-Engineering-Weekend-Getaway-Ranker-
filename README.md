@@ -1,4 +1,4 @@
-# Local Travel Recommendation Engine in India
+# Travel Recommendation Engine in India
 
 This project implements a **Python-based travel recommendation system**
 that suggests the **best nearby weekend destinations** in India based on a
@@ -42,7 +42,7 @@ Sample outputs are included in the notebook for:
 - Kolkata
 
 ---
-
+## Installation & Execution 
 ## How to Run
 
 ```bash
